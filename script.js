@@ -141,7 +141,7 @@ infoBtns.forEach((btn) =>
 
 copyEmailBtn.addEventListener("click", async () => {
     try {
-        await navigator.clipboard.writeText("rfvr84322@edu.ucl.dk");
+        await navigator.clipboard.writeText("rvfr84322@edu.ucl.dk");
 
         copyEmailSuccess.classList.add("active");
 
