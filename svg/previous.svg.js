@@ -1,0 +1,1 @@
+export const previousSvg = '<svg class="modal-previous-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16,22L6,12L16,2l1.78,1.77L9.55,12l8.23,8.23L16,22Z"/></svg>';

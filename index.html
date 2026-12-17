@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="da">
+    <head>
+        <title>Franch Designs Portfolio</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Franch Designs - multimediedesigner og frontend udvikler præsentationsportfolio">
+        <link rel="icon" type="image/png" href="img/logo_favicon.png">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.cdnfonts.com/css/hind" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/prompt" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div id="header-content">
+                <span id="logo-container" class="icon-container"></span>
+                <button id="menu-toggle">
+                    <span id="menu-icon-container" class="icon-container"></span>
+                </button>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#about">Om mig</a></li>
+                        <li><a href="#projects">Projekter</a></li>
+                        <li><a href="#skills">Kompetencer</a></li>
+                        <li><a href="#education">Uddannelse</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section id="about">
+                <div class="section-content">
+                    <div id="about-content">
+                        <div id="about-text">
+                            <h1>UI/UX Designer og<br>Frontend Udvikler</h1>
+                            <hr class="heading-divider">
+                            <div id="about-text-description">
+                                <h2>Lidt om mig</h2>
+                                <p>
+                                    Mit navn er Rasmus Franch.
+                                </p>
+                                <p>
+                                    Gennem mange års brug af software og computerspil har jeg udviklet en interesse for brugergrænsefladedesign og brugeroplevelse. Derudover synes jeg, det er spændende at lære nye programmeringsmetoder til at løse udfordrende problemer.
+                                </p>
+                                <p>
+                                    Jeg har studeret programmering online siden 2023, og i dag læser jeg til multimediedesigner. Studiet fylder meget, så der er ikke så meget tid til at kode som tidligere, men jeg arbejder stadig på egne projekter, når jeg får en idé.
+                                </p>
+                                <p>
+                                    Jeg elsker at kaste mig ud i kreative ting. I øjeblikket prøver jeg at lære fingerspil på guitaren, og jeg holder også af at lave mad og prøve nye retter af. Når jeg skal slappe af om aftenen, er det som regel med et computerspil.
+                                </p>
+                            </div>
+                        </div>
+                        <div id="portrait-container">
+                            <img id="about-portrait" src="img/portrait.webp" alt="Portræt billede">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="projects">
+                <div class="section-content">
+                    <h2>Projekter</h2>
+                    <hr class="heading-divider">
+                    <div id="projects-container">
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/landing-mobile.png">
+                                <img class="project-img" src="img/landing.webp" alt="Produktlandingsside">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Produktlandingsside</h3>
+                                <p>Eksempel på en produktlandingsside</p>
+                            </div>
+                            <button class="project-btn" data-modal="landing-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/mkwr-mobile.png">
+                                <img class="project-img" src="img/mkwr.webp" alt="Mario Kart World Randomizer">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Mario Kart World Randomizer</h3>
+                                <p>Få en tilfældig bane til Mario Kart World</p>
+                            </div>
+                            <button class="project-btn" data-modal="mkwr-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/tic-mobile.png">
+                                <img class="project-img" src="img/tic.webp" alt="Kryds og bolle spil">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Kryds og bolle</h3>
+                                <p>Spil kryds og bolle i din browser</p>
+                            </div>
+                            <button class="project-btn" data-modal="tic-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/drum-mobile.png">
+                                <img class="project-img" src="img/drum.webp" alt="Digital trommemaskine">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Trommemaskine</h3>
+                                <p>Lav beats med den digitale trommemaskine</p>
+                            </div>
+                            <button class="project-btn" data-modal="drum-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/sudoku-mobile.png">
+                                <img class="project-img" src="img/sudoku.webp" alt="Sudokuløser">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Sudokuløser</h3>
+                                <p>Få løsningen til din sudoku</p>
+                            </div>
+                            <button class="project-btn" data-modal="sudoku-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                        <div class="project-card">
+                            <picture>
+                                <source media="(max-width: 768px)" srcset="img/calc-mobile.png">
+                                <img class="project-img" src="img/calc.webp" alt="Lommeregner">
+                            </picture>
+                            <div class="project-text">
+                                <h3>Lommeregner</h3>
+                                <p>En lommeregner du kan regne med</p>
+                            </div>
+                            <button class="project-btn" data-modal="calc-modal">Se projekt<span class="icon-container expand-icon-container"></span></button>
+                        </div>
+                    </div>
+                    <div id="project-modal-container" class="modal-container">
+                        <button id="project-modal-close-btn" class="modal-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                        <button id="project-modal-previous-btn" class="modal-btn modal-previous-btn"  data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                        <div class="modal-layers">
+                            <div id="landing-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Produktlandingsside</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Produktlandingsside"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Produktlandingsside</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>Eksempel på en produktlandingsside til guitarlektioner.</p>
+                                        <p>Siden har et professionelt look og responsivt design.</p>
+                                    </div>
+                                    <a class="project-link" href="https://projekter.franchdesigns.dk/landing/" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="mkwr-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Mario Kart World Randomizer</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Mario Kart World Randomizer"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Mario Kart World Randomizer</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>Få en tilfældig bane til computerspillet Mario Kart World.</p>
+                                        <p>Tilpas appen til dine behov. Slå baner til og fra, og undgå gentagelser ved at vælge, hvor mange baner der skal køres, før den samme bane kan dukke op igen.</p>
+                                    </div>
+                                    <a class="project-link" href="https://mkwr.pages.dev" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="tic-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Kryds og bolle</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Kryds og bolle"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Kryds og bolle</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>Spil kryds og bolle i din browser.</p>
+                                        <p>Spillet viser, hvem der vinder, eller om det ender uafgjort.</p>
+                                    </div>
+                                    <a class="project-link" href="https://projekter.franchdesigns.dk/tic/" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="drum-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Trommemaskine</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Trommemaskine"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Trommemaskine</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>Lav beats med den digitale trommemaskine.</p>
+                                        <p>Spil med musen eller tastaturet.</p>
+                                    </div>
+                                    <a class="project-link" href="https://projekter.franchdesigns.dk/drum/" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sudoku-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Sudokuløser</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Sudokuløser"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Sudokuløser</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>Få løsningen til din sudoku.</p>
+                                        <p>Tryk på "Example" og derefter "Solve" for at se, hvordan det virker. Du kan også indtaste din egen sudoku.</p>
+                                    </div>
+                                    <a class="project-link" href="https://projekter.franchdesigns.dk/sudoku/" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="calc-modal" class="project-modal">
+                                <div class="modal-bar">
+                                    <h3>Lommeregner</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="info-btn"><span class="icon-container info-icon-container"></span></button>
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <iframe class="modal-iframe" src="about:blank" title="Lommeregner"></iframe>
+                                <div class="modal-bottom">
+                                    <div class="project-modal-text">
+                                        <div class="project-title-row">
+                                            <h3>Lommeregner</h3>
+                                            <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                        </div>
+                                        <p>En lommeregner du kan regne med.</p>
+                                        <p>Læg sammen, træk fra, gange og divider.</p>
+                                    </div>
+                                    <a class="project-link" href="https://projekter.franchdesigns.dk/calc/" target="_blank">Gå til projektets hjemmeside<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <span class="interactive-label">Interaktiv demo<span class="icon-container arrow-icon-container"></span></span>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="project-modal-next-btn" class="modal-btn modal-next-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                    </div>
+                </div>
+            </section>
+            <section id="skills">
+                <div class="section-content">
+                    <h2>Kompetencer</h2>
+                    <hr class="heading-divider">
+                    <div id="skills-content">
+                        <div class="skills-card">
+                            <span id="html-icon-container" class="icon-container"></span>
+                            <div class="skills-text">
+                                <h3>HTML</h3>
+                                <p class="skills-description">Struktur og tilgængelighed</p>
+                                <p class="skills-tags">Semantik · Formularer</p>
+                            </div>
+                        </div>
+                        <div class="skills-card">
+                            <span id="css-icon-container" class="icon-container"></span>
+                            <div class="skills-text">
+                                <h3>CSS</h3>
+                                <p class="skills-description">Responsivt design og visuel styling</p>
+                                <p class="skills-tags">Flexbox · Grid · Bootstrap · Tailwind</p>
+                            </div>
+                        </div>
+                        <div class="skills-card">
+                            <span id="js-icon-container" class="icon-container"></span>
+                            <div class="skills-text">
+                                <h3>JavaScript</h3>
+                                <p class="skills-description">Dynamisk indhold og funktionalitet</p>
+                                <p class="skills-tags">DOM · Events · API integration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="education">
+                <div class="section-content">
+                    <h2>Uddannelse</h2>
+                    <hr class="heading-divider">
+                    <div id="certificates-container">
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="cs50-modal">
+                                <img class="certificate-img" src="img/cs50-thumbnail.webp" alt="HarvardX CS50x certifikat">
+                            </button>
+                            <p class="certificate-text">Introduction to Computer Science</p>
+                        </div>
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="responsive-modal">
+                                <img class="certificate-img" src="img/responsive-web-design-thumbnail.webp" alt="freeCodeCamp Responsive Web Design certifikat">
+                            </button>
+                            <p class="certificate-text">Responsive Web Design</p>
+                        </div>
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="frontend-modal">
+                                <img class="certificate-img" src="img/front-end-development-libraries-thumbnail.webp" alt="freeCodeCamp Front-End Development Libraries certifikat">
+                            </button>
+                            <p class="certificate-text">Front-End Development Libraries</p>
+                        </div>
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="javascript-modal">
+                                <img class="certificate-img" src="img/javascript-algorithms-and-data-structures-thumbnail.webp" alt="freeCodeCamp JavaScript Algorithms and Data Structures certifikat">
+                            </button>
+                            <p class="certificate-text">JavaScript Algorithms and Data Structures</p>
+                        </div>
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="backend-modal">
+                                <img class="certificate-img" src="img/back-end-development-and-apis-thumbnail.webp" alt="freeCodeCamp Back-End Development and APIs certifikat">
+                            </button>
+                            <p class="certificate-text">Back-End Development and APIs</p>
+                        </div>
+                        <div class="certificate">
+                            <button class="certificate-btn" data-modal="data-modal">
+                                <img class="certificate-img" src="img/data-visualization-thumbnail.webp" alt="freeCodeCamp Data Visualization certifikat">
+                            </button>
+                            <p class="certificate-text">Data Visualization</p>
+                        </div>
+                    </div>
+                    <div id="certificate-modal-container" class="modal-container">
+                        <button id="certificate-modal-close-btn" class="modal-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                        <button id="certificate-modal-previous-btn" class="modal-btn modal-previous-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                        <div class="modal-layers">
+                            <div id="cs50-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>Introduction to Computer Science</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/cs50.webp" alt="HarvardX CS50x certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://courses.edx.org/certificates/1768b9e79e844c5883a040b632932ab4" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://courses.edx.org/certificates/1768b9e79e844c5883a040b632932ab4" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="responsive-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>Responsive Web Design</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/responsive-web-design.webp" alt="freeCodeCamp Responsive Web Design certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/responsive-web-design" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/responsive-web-design" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="frontend-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>Front-End Development Libraries</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/front-end-development-libraries.webp" alt="freeCodeCamp Front-End Development Libraries certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/front-end-development-libraries" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/front-end-development-libraries" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="javascript-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>JavaScript Algorithms and Data Structures</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/javascript-algorithms-and-data-structures.webp" alt="freeCodeCamp JavaScript Algorithms and Data Structures certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/javascript-algorithms-and-data-structures" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/javascript-algorithms-and-data-structures" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="backend-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>Back-End Development and APIs</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/back-end-development-and-apis.webp" alt="freeCodeCamp Back-End Development and APIs certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/back-end-development-and-apis" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/back-end-development-and-apis" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="data-modal" class="certificate-modal">
+                                <div class="modal-bar">
+                                    <h3>Data Visualization</h3>
+                                    <div class="modal-bar-actions">
+                                        <button class="mobile-close-btn" data-action="close"><span class="icon-container modal-close-icon-container"></span></button>
+                                    </div>
+                                </div>
+                                <div class="certificate-img-container">
+                                    <img src="img/data-visualization.webp" alt="freeCodeCamp Data Visualization certifikat">
+                                </div>
+                                <div class="certificate-modal-text">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/data-visualization" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                </div>
+                                <div class="modal-footer">
+                                    <a class="project-link" href="https://www.freecodecamp.org/certification/rasmus_f/data-visualization" target="_blank">Verificér certifikat<span class="icon-container open-new-icon-container"></span></a>
+                                    <div class="modal-navigation">
+                                        <button class="mobile-previous-btn modal-btn" data-action="prev"><span class="icon-container modal-previous-icon-container"></span></button>
+                                        <span class="project-modal-counter" data-counter></span>
+                                        <button class="mobile-next-btn modal-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="certificate-modal-next-btn" class="modal-btn modal-next-btn" data-action="next"><span class="icon-container modal-next-icon-container"></span></button>
+                    </div>
+                </div>
+            </section>
+            <section id="contact">
+                <div class="section-content">
+                    <h2>Kontakt</h2>
+                    <hr class="heading-divider">
+                    <div id="contact-content">
+                        <div id="contact-text">
+                            <h3>Har du et projekt i tankerne?</h3>
+                            <p>Jeg bygger hjemmesider og apps med fokus på responsivt design og gode brugeroplevelser. Alt lige fra produktsider til interaktive værktøjer.</p>
+                            <p>Send mig en mail, hvor du fortæller om dit projekt og din tidsramme, så vender jeg tilbage inden for 1 til 2 hverdage.</p>
+                        </div>
+                        <address>
+                            <a id="contact-btn" href="mailto:rfvr84322@edu.ucl.dk">Send mig en mail<span id="contact-icon-container" class="icon-container"></span></a>
+                            <div id="copy-email-container">
+                                <button id="copy-email-btn">rfvr84322@edu.ucl.dk<span id="copy-icon-container" class="icon-container"></span></button>
+                                <p id="copy-email-success">Kopieret ✓</p>
+                            </div>
+                        </address>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div id="footer-content">
+                <p>&copy; 2026 Franch Designs</p>
+            </div>
+        </footer>
+
+        <script type="module" src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,1 @@
+export const nextSvg = '<svg class="modal-next-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.03,22L6.25,20.23L14.48,12L6.25,3.77L8.03,2l10,10l-10,10Z"/></svg>';

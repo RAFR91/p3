@@ -1,0 +1,1 @@
+export const expandSvg = '<svg class="material-symbols-outlined expand-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5,19V13H7v4h4v2H5Zm12-8V7H13V5h6v6H17Z"/></svg>'
